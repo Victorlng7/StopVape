@@ -8,7 +8,7 @@ import {
     calculerVolumeBooster,
 } from "./script/scriptGout.ts";
 
-const volumesDisponiblesMl = [50, 100, 200, 500];
+const volumesDisponiblesMl = [50, 100, 250, 500];
 const volumeFinalMl = ref(50);
 
 const tauxNicotineDisponiblesMgMl = [0, 1.5, 3, 6, 12];
